@@ -10,7 +10,7 @@
 +  支持任务依赖(待完善)
 +  支持任务计划(待完善)
 
-##### 简单脚本使用示例
+##### 简单脚本调用示例
 ```java
 import com.minsx.framework.common.shell.core.Shell;
 import org.junit.Test;
@@ -56,12 +56,12 @@ public class ShellTest {
 2018-04-04 15:57:15.402  INFO 12720 --- [ost-startStop-1] o.s.web.context.ContextLoader            : Root WebApplicationContext: initialization completed in 6249 ms
 ```
 
-##### 复杂脚本使用示例
+##### 复杂脚本调用示例
 ```java
 import com.minsx.framework.common.shell.core.Shell;
 import org.junit.Test;
 
-public class SimpleTest {
+public class ShellTest {
 
     @Test
     public void RunTextShell() throws InterruptedException {
