@@ -1,4 +1,3 @@
-# Minsx-framework
 #### Minsx (米斯艾克斯、简称米斯)
 + Min : 轻量 
 + S : Spring框架 
