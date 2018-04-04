@@ -15,7 +15,7 @@
 
 ### 项目文档
 +  Minsx-framework-common
-+  +  Minsx-framework-common-basic
-+  +  Minsx-framework-common-excel
-+  +  Minsx-framework-common-mail
+++  Minsx-framework-common-basic
+++  Minsx-framework-common-excel
+++  Minsx-framework-common-mail
 +  Minsx-framework-security
