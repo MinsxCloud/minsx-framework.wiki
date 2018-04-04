@@ -11,7 +11,6 @@
 
 ##### Excel Reader使用示例
 ```java
-
 import com.alibaba.fastjson.JSON;
 import org.junit.Before;
 import org.junit.Test;
@@ -95,7 +94,6 @@ public class ExcelTest {
     }
 
 }
-
 ```
 
 ##### 输出结果
@@ -175,5 +173,14 @@ public class ExcelTest {
 		}]
 	}, ........]
 }]
+```
 
+##### Maven依赖使用请参考
++ POM引入：
+```
+<dependency>
+  <groupId>com.minsx</groupId>
+  <artifactId>minsx-framework-common-excel</artifactId>
+  <version>1.0.0</version>
+</dependency>
 ```
