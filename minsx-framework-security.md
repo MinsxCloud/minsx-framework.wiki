@@ -302,7 +302,7 @@ public class SystemController {
 ```
 
 ##### Maven依赖使用请参考
-+ POM引入：
++ POM引入(暂未发布)：
 ```
 <dependency>
   <groupId>com.minsx</groupId>
