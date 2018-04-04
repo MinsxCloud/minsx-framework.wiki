@@ -1,5 +1,4 @@
-### minsx-framework-common-excel
-##### 主要用于Excel数据到JAVA对象解析转化
+##### 项目描述:主要用于Excel数据到JAVA对象解析转化
 
 ##### 主要功能
 +  支持.xls与.xlsx
