@@ -19,5 +19,5 @@
     *  Minsx-framework-common-basic
     *  Minsx-framework-common-excel
     *  Minsx-framework-common-mail
-    *  Minsx-framework-common-shell
+    *  [Minsx-framework-common-shell](https://github.com/MinsxCloud/minsx-framework/wiki/minsx-framework-common-shell)
 * Minsx-framework-security
