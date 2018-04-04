@@ -9,14 +9,6 @@
 +  支持事件通知
 +  支持单点登录(待完善)
 
-##### 引入方式
-```
-<dependency>
-   <groupId>com.minsx</groupId>
-   <artifactId>minsx-framework-security-core</artifactId>
-   <version>1.0.0</version>
-</dependency>         
-```
 ##### 全局配置
 ```java
 import com.minsx.framework.security.api.configure.WebSecurity;
@@ -261,6 +253,17 @@ public class SystemController {
 
 ##### 验证角色
 ```java
+import com.minsx.framework.security.api.annotation.Logic;
+import com.minsx.framework.security.api.annotation.Order;
+import com.minsx.framework.security.api.annotation.Scope;
+import com.minsx.framework.security.api.annotation.VerifyRole;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.DeleteMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
+
 @Controller
 @RequestMapping(value = "/user")
 public class SystemController {
@@ -276,6 +279,15 @@ public class SystemController {
 
 ##### 验证表达式
 ```java
+import com.minsx.framework.security.api.annotation.Script;
+import com.minsx.framework.security.api.annotation.VerifyExpression;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.DeleteMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
+
 @Controller
 @RequestMapping(value = "/user")
 public class SystemController {
@@ -287,4 +299,14 @@ public class SystemController {
     }
 
 }
+```
+
+##### Maven依赖使用请参考
++ POM引入：
+```
+<dependency>
+  <groupId>com.minsx</groupId>
+  <artifactId>minsx-framework-security</artifactId>
+  <version>1.0.0</version>
+</dependency>
 ```
