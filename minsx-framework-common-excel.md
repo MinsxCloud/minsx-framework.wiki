@@ -1,7 +1,8 @@
 ### minsx-framework-common-excel
-##### 主要用于JAVA与其他语言程序之间的进程调用与交互
+##### 主要用于Excel数据到JAVA对象解析转化
 
 ##### 主要功能
++  支持.xls与.xlsx
 +  支持同名列
 +  支持合并单元格判断及取值
 +  支持JAVA对象转化
