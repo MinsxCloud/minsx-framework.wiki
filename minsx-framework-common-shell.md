@@ -4,6 +4,8 @@
 +  支持跨平台Shell脚本调用
 +  支持异步和同步调用
 +  支持多行语句调用
++  支持获取Shell的进程树信息
++  支持对复杂脚本的终止操作
 +  支持报错通知(待完善)
 +  支持输出流交互
 +  支持任务依赖(待完善)
@@ -109,4 +111,55 @@ please input your name:
 Your name is Joker
 end
 true
+```
+
+##### 以bat脚本文件的方式启动Spring Boot工程,查看当前Shell的进程树信息,并停止当前脚本
+```java
+import com.alibaba.fastjson.JSON;
+import com.minsx.framework.common.shell.core.Shell;
+import org.junit.Test;
+
+public class SimpleTest {
+
+    @Test
+    public void RunSimpleTest() throws InterruptedException {
+        Shell shell = Shell.build("cmd /c Run.bat").inPath("E:\\Temp\\RunTest\\MsAuthServer").sync(false).logged(true);
+        shell.run();
+        Thread.sleep(25000);
+        System.out.println(JSON.toJSONString(shell.getProcessInfoTree()));
+        shell.stop();
+    }
+
+}
+```
+##### 输出结果
+```
+{
+	"child": [{
+		"child": [],
+		"commandLine": "\\??\\C:\\Windows\\system32\\conhost.exe 0x4",
+		"creationDate": 1526708393617,
+		"description": "conhost.exe",
+		"executablePath": "C:\\Windows\\system32\\conhost.exe",
+		"name": "conhost.exe",
+		"parentProcessId": 14748,
+		"processId": 6916
+	}, {
+		"child": [],
+		"commandLine": "java  -jar minsx-authorization-starter-1.0.0.jar",
+		"creationDate": 1526708431847,
+		"description": "java.exe",
+		"executablePath": "C:\\ProgramData\\Oracle\\Java\\javapath\\java.exe",
+		"name": "java.exe",
+		"parentProcessId": 14748,
+		"processId": 8936
+	}],
+	"commandLine": "cmd /c Run.bat",
+	"creationDate": 1526708383700,
+	"description": "cmd.exe",
+	"executablePath": "C:\\Windows\\SYSTEM32\\cmd.exe",
+	"name": "cmd.exe",
+	"parentProcessId": 10420,
+	"processId": 14748
+}
 ```
