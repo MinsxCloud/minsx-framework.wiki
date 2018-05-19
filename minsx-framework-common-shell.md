@@ -122,7 +122,7 @@ import org.junit.Test;
 public class SimpleTest {
 
     @Test
-    public void RunSimpleTest() throws InterruptedException {
+    public void getProcessInfoTreeAndStop() throws InterruptedException {
         Shell shell = Shell.build("cmd /c Run.bat").inPath("E:\\Temp\\RunTest\\MsAuthServer").sync(false).logged(true);
         shell.run();
         Thread.sleep(25000);
