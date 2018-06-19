@@ -22,6 +22,6 @@
 * [Minsx-framework-security](https://github.com/MinsxCloud/minsx-framework/wiki/minsx-framework-security)
 
 ### 联系方式
-+ Email：E-mail：support@minsx.com
++ E-mail：support@minsx.com
 + Git：github.com/MinsxCloud
 + Web：https://www.minsx.com/
